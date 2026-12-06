@@ -1,0 +1,52 @@
+{
+ "flash-mobile": {
+  "n": 120,
+  "with_html": 120,
+  "truncated": 0,
+  "flagged": 35,
+  "kinds": {
+   "contrast": 31,
+   "missing": 5
+  },
+  "units_absent": 5,
+  "units_hidden": 0,
+  "units": 3222
+ },
+ "flash-shot": {
+  "n": 120,
+  "with_html": 119,
+  "truncated": 1,
+  "flagged": 29,
+  "kinds": {
+   "contrast": 25,
+   "missing": 6,
+   "clipped": 1,
+   "hoverflow": 1,
+   "overlap": 1
+  },
+  "units_absent": 12,
+  "units_hidden": 0,
+  "units": 3176
+ },
+ "pro-spec": {
+  "n": 120,
+  "with_html": 120,
+  "truncated": 0,
+  "flagged": 0,
+  "kinds": {},
+  "units_absent": 0,
+  "units_hidden": 0,
+  "units": 3222
+ },
+ "low_contrast_units": {
+  "n": 210,
+  "p10_p50_p90": [
+   2.81,
+   4.13,
+   4.48
+  ],
+  "lt3": 30,
+  "3to4": 61,
+  "4to4.5": 119
+ }
+}

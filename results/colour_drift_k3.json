@@ -1,0 +1,40 @@
+{
+ "qwen-shot": {
+  "drafts": 119,
+  "texts": 2767,
+  "ref_below": 0,
+  "draft_below": 342,
+  "drafts_with_violation": 70,
+  "fg_same": 0.05059631369714492,
+  "bg_same": 0.3079147090711962,
+  "ratio_p10_50_90": [
+   0.414,
+   1.106,
+   1.716
+  ],
+  "violation_cause": {
+   "both moved": 107,
+   "text colour moved": 144,
+   "background moved": 91
+  }
+ },
+ "qwen-shotpal": {
+  "drafts": 119,
+  "texts": 2726,
+  "ref_below": 0,
+  "draft_below": 181,
+  "drafts_with_violation": 45,
+  "fg_same": 0.43983859134262654,
+  "bg_same": 0.6940572267057961,
+  "ratio_p10_50_90": [
+   0.424,
+   1.0,
+   2.05
+  ],
+  "violation_cause": {
+   "text colour moved": 109,
+   "both moved": 50,
+   "background moved": 22
+  }
+ }
+}

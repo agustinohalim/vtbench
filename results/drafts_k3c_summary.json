@@ -1,0 +1,44 @@
+{
+ "qwen-shot": {
+  "n": 120,
+  "with_html": 118,
+  "truncated": 1,
+  "flagged": 100,
+  "kinds": {
+   "contrast": 68,
+   "hoverflow": 47,
+   "missing": 48,
+   "clipped": 25
+  },
+  "units_absent": 241,
+  "units_hidden": 34,
+  "units": 3130
+ },
+ "qwen-shotpal": {
+  "n": 120,
+  "with_html": 119,
+  "truncated": 1,
+  "flagged": 87,
+  "kinds": {
+   "clipped": 20,
+   "hoverflow": 26,
+   "missing": 58,
+   "contrast": 41,
+   "covered": 2
+  },
+  "units_absent": 292,
+  "units_hidden": 18,
+  "units": 3201
+ },
+ "low_contrast_units": {
+  "n": 556,
+  "p10_p50_p90": [
+   1.27,
+   3.43,
+   4.3
+  ],
+  "lt3": 189,
+  "3to4": 266,
+  "4to4.5": 101
+ }
+}

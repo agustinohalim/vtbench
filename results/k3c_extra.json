@@ -1,0 +1,115 @@
+{
+ "cut": 97,
+ "truncated_without_html": [
+  "p05008_qwen-shot_0",
+  "p05031_qwen-shotpal_0",
+  "p05049_qwen-shot_0"
+ ],
+ "seconds_median": 42.43709874153137,
+ "tokens": {
+  "qwen-shot": {
+   "texts": 2786,
+   "text_is_token": 0.32160804020100503,
+   "background_is_token": 0.3912419239052405,
+   "violating_texts": {
+    "text not token, background token": 104,
+    "text token, background not token": 191,
+    "text not token, background not token": 90,
+    "text token, background token": 6
+   }
+  },
+  "qwen-shotpal": {
+   "texts": 2793,
+   "text_is_token": 0.8338703902613677,
+   "background_is_token": 0.9538131041890441,
+   "violating_texts": {
+    "text token, background not token": 27,
+    "text token, background token": 77,
+    "text not token, background token": 60,
+    "text not token, background not token": 1
+   }
+  }
+ },
+ "segments": {
+  "qwen-shot": {
+   "before": {
+    "references": 25,
+    "drafts": 48,
+    "drafts_with_violation": 33,
+    "share": 0.6875
+   },
+   "after": {
+    "references": 36,
+    "drafts": 70,
+    "drafts_with_violation": 35,
+    "share": 0.5
+   },
+   "difference": {
+    "point": 0.1875,
+    "ci": [
+     0.004,
+     0.36
+    ]
+   }
+  },
+  "qwen-shotpal": {
+   "before": {
+    "references": 24,
+    "drafts": 48,
+    "drafts_with_violation": 15,
+    "share": 0.3125
+   },
+   "after": {
+    "references": 36,
+    "drafts": 71,
+    "drafts_with_violation": 26,
+    "share": 0.36619718309859156
+   },
+   "difference": {
+    "point": -0.05369718309859156,
+    "ci": [
+     -0.241,
+     0.125
+    ]
+   }
+  },
+  "flash-shot on the same references": {
+   "before": {
+    "drafts": 50,
+    "drafts_with_violation": 7,
+    "share": 0.14
+   },
+   "after": {
+    "drafts": 69,
+    "drafts_with_violation": 18,
+    "share": 0.2608695652173913
+   }
+  }
+ },
+ "viewport": {
+  "qwen-shot": {
+   "390": {
+    "drafts": 63,
+    "drafts_with_violation": 37,
+    "share": 0.5873015873015873
+   },
+   "1280": {
+    "drafts": 55,
+    "drafts_with_violation": 31,
+    "share": 0.5636363636363636
+   }
+  },
+  "qwen-shotpal": {
+   "390": {
+    "drafts": 64,
+    "drafts_with_violation": 22,
+    "share": 0.34375
+   },
+   "1280": {
+    "drafts": 55,
+    "drafts_with_violation": 19,
+    "share": 0.34545454545454546
+   }
+  }
+ }
+}

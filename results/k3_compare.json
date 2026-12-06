@@ -1,0 +1,197 @@
+{
+ "all": {
+  "qwen-shot": {
+   "refs": 60,
+   "drafts": 119,
+   "texts": 2767,
+   "texts_below": 342,
+   "drafts_with_violation": 70,
+   "share": 0.5882352941176471,
+   "ci": [
+    0.48739495798319327,
+    0.6834110169491522
+   ],
+   "fg_same": 0.05059631369714492,
+   "bg_same": 0.3079147090711962,
+   "ratio_p10_50_90": [
+    0.414,
+    1.106,
+    1.716
+   ]
+  },
+  "qwen-shotpal": {
+   "refs": 60,
+   "drafts": 119,
+   "texts": 2726,
+   "texts_below": 181,
+   "drafts_with_violation": 45,
+   "share": 0.37815126050420167,
+   "ci": [
+    0.2856834975369458,
+    0.47509081196581143
+   ],
+   "fg_same": 0.43983859134262654,
+   "bg_same": 0.6940572267057961,
+   "ratio_p10_50_90": [
+    0.424,
+    1.0,
+    2.05
+   ]
+  },
+  "flash-shot": {
+   "refs": 60,
+   "drafts": 119,
+   "texts": 3164,
+   "texts_below": 87,
+   "drafts_with_violation": 25,
+   "share": 0.21008403361344538,
+   "ci": [
+    0.13445378151260504,
+    0.288135593220339
+   ],
+   "fg_same": 0.10335018963337547,
+   "bg_same": 0.425094816687737,
+   "ratio_p10_50_90": [
+    0.731,
+    0.996,
+    1.234
+   ]
+  },
+  "flash-shotpal": {
+   "refs": 25,
+   "drafts": 46,
+   "texts": 1094,
+   "texts_below": 0,
+   "drafts_with_violation": 0,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "fg_same": 0.9488117001828154,
+   "bg_same": 0.9835466179159049,
+   "ratio_p10_50_90": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "paired": {
+  "qwen-shot": {
+   "refs": 25,
+   "drafts": 50,
+   "texts": 1014,
+   "texts_below": 148,
+   "drafts_with_violation": 32,
+   "share": 0.64,
+   "ci": [
+    0.46,
+    0.8
+   ],
+   "fg_same": 0.0650887573964497,
+   "bg_same": 0.25542406311637084,
+   "ratio_p10_50_90": [
+    0.384,
+    1.059,
+    1.809
+   ]
+  },
+  "qwen-shotpal": {
+   "refs": 25,
+   "drafts": 50,
+   "texts": 1054,
+   "texts_below": 79,
+   "drafts_with_violation": 19,
+   "share": 0.38,
+   "ci": [
+    0.22,
+    0.54
+   ],
+   "fg_same": 0.4857685009487666,
+   "bg_same": 0.6764705882352942,
+   "ratio_p10_50_90": [
+    0.424,
+    1.0,
+    2.11
+   ]
+  },
+  "flash-shot": {
+   "refs": 25,
+   "drafts": 50,
+   "texts": 1173,
+   "texts_below": 43,
+   "drafts_with_violation": 11,
+   "share": 0.22,
+   "ci": [
+    0.1,
+    0.36
+   ],
+   "fg_same": 0.09207161125319693,
+   "bg_same": 0.45865302642796246,
+   "ratio_p10_50_90": [
+    0.748,
+    1.027,
+    1.379
+   ]
+  },
+  "flash-shotpal": {
+   "refs": 25,
+   "drafts": 46,
+   "texts": 1094,
+   "texts_below": 0,
+   "drafts_with_violation": 0,
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "fg_same": 0.9488117001828154,
+   "bg_same": 0.9835466179159049,
+   "ratio_p10_50_90": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "diff": {
+  "qwen-shot - qwen-shotpal": {
+   "point": 0.26,
+   "ci": [
+    0.039999999999999925,
+    0.49999999999999994
+   ]
+  },
+  "flash-shot - flash-shotpal": {
+   "point": 0.22,
+   "ci": [
+    0.1,
+    0.36
+   ]
+  },
+  "qwen-shot - flash-shot": {
+   "point": 0.42000000000000004,
+   "ci": [
+    0.19999999999999996,
+    0.62
+   ]
+  },
+  "qwen-shot - qwen-shotpal, own references": {
+   "references": 60,
+   "point": 0.2100840336134454,
+   "ci": [
+    0.07156687675070031,
+    0.3416720085470086
+   ]
+  },
+  "flash-shot - flash-shotpal, own references": {
+   "references": 25,
+   "point": 0.22,
+   "ci": [
+    0.1,
+    0.36
+   ]
+  }
+ }
+}

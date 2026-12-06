@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+runs/
+*.pyc
+vendor/
+colab/*.jsonl
+colab/out_*/
+scripts/scan_public.py

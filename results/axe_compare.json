@@ -1,0 +1,458 @@
+{
+ "drafts": {
+  "axe_version": "4.10.2",
+  "n": 359,
+  "vt_and_axe": 55,
+  "vt_only": 1,
+  "axe_only": 2,
+  "neither": 301,
+  "by_setting": {
+   "flash-shot": {
+    "n": 119,
+    "vt": 25,
+    "axe": 26,
+    "both": 24,
+    "axe_incomplete": 5
+   },
+   "pro-spec": {
+    "n": 120,
+    "vt": 0,
+    "axe": 0,
+    "both": 0,
+    "axe_incomplete": 0
+   },
+   "flash-mobile": {
+    "n": 120,
+    "vt": 31,
+    "axe": 31,
+    "both": 31,
+    "axe_incomplete": 1
+   }
+  },
+  "units_matched": 203,
+  "ratio_abs_diff_median": 0.0050360827244011475,
+  "ratio_abs_diff_p95": 0.0093366759613982,
+  "units_vt_flag_axe_pass": 7,
+  "units_axe_violation_vt_pass": 0,
+  "axe_expected_counts": {
+   "4.5:1": 369
+  },
+  "examples_vt_only": [
+   [
+    "p05015_flash-shot_0",
+    "Beltovdri lasdan pensulsul kaqulas zekat",
+    4.36
+   ],
+   [
+    "p05015_flash-shot_0",
+    "Qufa lasnornor norlasi quriri senbello s",
+    4.36
+   ],
+   [
+    "p05015_flash-shot_0",
+    "Oxovnor miveka plazequi tovsenpla nana r",
+    4.36
+   ],
+   [
+    "p05015_flash-shot_0",
+    "Rizbel zezui suira cusucox penplao cusri",
+    4.36
+   ],
+   [
+    "p05041_flash-shot_1",
+    "Mosen norlo plakalo love sutvobbel penla",
+    3.97
+   ],
+   [
+    "p05051_flash-shot_0",
+    "Norradri quioxka",
+    3.16
+   ],
+   [
+    "p05059_flash-shot_1",
+    "Sullas drihullo senten senox nalohul gri",
+    4.49
+   ]
+  ],
+  "examples_axe_only": []
+ },
+ "bench": {
+  "n": 1338,
+  "n_bases": 40,
+  "auroc": {
+   "missing": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "clipped": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 0.9967532467532467,
+     "ci": [
+      0.990066225165563,
+      1.0
+     ]
+    }
+   },
+   "covered": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "overlap": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 0.9875,
+     "ci": [
+      0.975,
+      0.996875
+     ]
+    }
+   },
+   "contrast": {
+    "axe": {
+     "auc": 0.996875,
+     "ci": [
+      0.990625,
+      1.0
+     ]
+    },
+    "vt:contrast": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "vt:any": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "fallback": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "hoverflow": {
+    "axe": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5,
+     "ci": [
+      0.5,
+      0.5
+     ]
+    },
+    "vt:any": {
+     "auc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "any": {
+    "axe": {
+     "auc": 0.5713644524236984,
+     "ci": [
+      0.5702146690518783,
+      0.5722673893405601
+     ]
+    },
+    "vt:contrast": {
+     "auc": 0.5718132854578097,
+     "ci": [
+      0.5714285714285714,
+      0.5723327305605787
+     ]
+    },
+    "vt:any": {
+     "auc": 0.9977558348294435,
+     "ci": [
+      0.9959386281588447,
+      0.9995495495495496
+     ]
+    }
+   }
+  },
+  "dose": {
+   "missing": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "clipped": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     0.9736842105263158,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "covered": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "overlap": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     0.9
+    ]
+   },
+   "contrast": {
+    "axe": [
+     0.975,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "vt:contrast": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "fallback": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "hoverflow": {
+    "axe": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:contrast": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vt:any": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "fpr": {
+   "clean": {
+    "axe": 0.0,
+    "axe_incomplete": 0.0,
+    "vt:contrast": 0.0,
+    "n": 40
+   },
+   "transparent_overlay": {
+    "axe": 0.0,
+    "axe_incomplete": 1.0,
+    "vt:contrast": 0.0,
+    "n": 40
+   },
+   "box_overlap": {
+    "axe": 0.0,
+    "axe_incomplete": 0.0,
+    "vt:contrast": 0.0,
+    "n": 29
+   },
+   "fitting_overflow": {
+    "axe": 0.0,
+    "axe_incomplete": 0.0,
+    "vt:contrast": 0.0,
+    "n": 35
+   },
+   "aa_recolor": {
+    "axe": 0.0,
+    "axe_incomplete": 0.0,
+    "vt:contrast": 0.0,
+    "n": 40
+   },
+   "stacking": {
+    "axe": 0.0,
+    "axe_incomplete": 0.0,
+    "vt:contrast": 0.0,
+    "n": 40
+   }
+  },
+  "incomplete_on_defects": {
+   "missing": 0.38125,
+   "clipped": 0.0,
+   "covered": 0.68125,
+   "overlap": 0.63125,
+   "contrast": 0.0,
+   "fallback": 0.0,
+   "hoverflow": 0.0
+  }
+ }
+}

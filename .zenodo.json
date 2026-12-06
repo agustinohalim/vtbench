@@ -1,0 +1,24 @@
+{
+  "title": "vtbench: visible-text and WCAG contrast checks for web pages rebuilt by multimodal models",
+  "upload_type": "software",
+  "description": "Code and aggregate results for a study of WCAG text contrast in web pages rebuilt by multimodal models from 60 synthetic WCAG-compliant references, crossing input (screenshot or text specification) with exact color tokens on DeepSeek-V4 flash, DeepSeek-V4 pro, and Qwen2.5-VL 7B. Includes the synthetic reference generator, the vtcheck pixel-based checker and its synthetic benchmark (vtbench), drafting and VLM-judge scripts (DeepSeek-V4 flash with reasoning; Qwen3-VL-8B-Thinking run offline with vLLM in a Colab notebook), axe-core comparison, and the statistics scripts with their aggregate outputs. All pages are synthetic; no real brand, person, or product appears.",
+  "creators": [
+    {
+      "name": "Halim, Agustino",
+      "orcid": "0009-0008-4388-1174",
+      "affiliation": "Universitas OSO"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "WCAG",
+    "color contrast",
+    "web accessibility",
+    "multimodal large language models",
+    "screenshot-to-code",
+    "VLM judge",
+    "axe-core",
+    "benchmark"
+  ],
+  "version": "1.0.0"
+}

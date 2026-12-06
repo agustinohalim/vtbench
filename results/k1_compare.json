@@ -1,0 +1,68 @@
+{
+ "refs": 60,
+ "flash-shot": {
+  "drafts": 119,
+  "texts": 3164,
+  "texts_below": 87,
+  "drafts_with_violation": 25,
+  "share": 0.21008403361344538,
+  "ci": [
+   0.13445378151260504,
+   0.288135593220339
+  ],
+  "fg_same": 0.10335018963337547,
+  "bg_same": 0.425094816687737
+ },
+ "flash-shotpal": {
+  "drafts": 114,
+  "texts": 3002,
+  "texts_below": 1,
+  "drafts_with_violation": 1,
+  "share": 0.008771929824561403,
+  "ci": [
+   0.0,
+   0.02679174710424707
+  ],
+  "fg_same": 0.9583610926049301,
+  "bg_same": 0.9007328447701533
+ },
+ "flash-spec": {
+  "drafts": 120,
+  "texts": 3222,
+  "texts_below": 14,
+  "drafts_with_violation": 2,
+  "share": 0.016666666666666666,
+  "ci": [
+   0.0,
+   0.05
+  ],
+  "fg_same": 0.9019242706393544,
+  "bg_same": 0.781812538795779
+ },
+ "pro-spec": {
+  "drafts": 120,
+  "texts": 3222,
+  "texts_below": 0,
+  "drafts_with_violation": 0,
+  "share": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "fg_same": 0.9345127250155183,
+  "bg_same": 0.8044692737430168
+ },
+ "flash-mobile": {
+  "drafts": 120,
+  "texts": 3217,
+  "texts_below": 123,
+  "drafts_with_violation": 31,
+  "share": 0.25833333333333336,
+  "ci": [
+   0.175,
+   0.3416666666666667
+  ],
+  "fg_same": 0.07273857631333541,
+  "bg_same": 0.4830587503885608
+ }
+}
