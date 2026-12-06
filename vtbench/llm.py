@@ -46,8 +46,7 @@ def chat(model: str, messages: list, max_tokens=4000, temperature=0.0, retries=4
                                  headers={"Authorization": f"Bearer {_key()}", "Content-Type": "application/json",
                                           "User-Agent": "vtbench/0.1"})
     last = None
-    # A slow local server keeps generating after the client gives up, so a retry there only adds load:
-    # VT_LLM_TIMEOUT (seconds) and VT_LLM_RETRIES let a local run wait longer and try once.
+    # Slow local servers keep generating after client timeout, so retries only add load; raise VT_LLM_TIMEOUT and set VT_LLM_RETRIES=1 locally.
     timeout = float(os.environ.get("VT_LLM_TIMEOUT", "600"))
     retries = int(os.environ.get("VT_LLM_RETRIES", retries))
     for a in range(retries):
